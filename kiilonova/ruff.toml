@@ -1,0 +1,9 @@
+extend-exclude = ["engine/legacy"]
+line-length = 140
+[lint.per-file-ignores]
+"engine/kiilonova_v2/reporting.py" = ["E501"]
+"kiilonova_v2/reporting.py" = ["E501"]
+
+[lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E701", "E702"]

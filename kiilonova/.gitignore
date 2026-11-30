@@ -1,0 +1,12 @@
+web/node_modules/
+web/dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+engine/runs/
+engine/dataset_mdm_300/
+runs/
+dataset_mdm_300/
+.vercel/
+.vercel
+*.tsbuildinfo

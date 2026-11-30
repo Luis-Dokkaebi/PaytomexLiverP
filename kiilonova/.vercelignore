@@ -1,0 +1,8 @@
+web/node_modules
+web/dist
+**/__pycache__
+**/.pytest_cache
+engine/tests
+engine/legacy
+engine/runs
+engine/dataset_mdm_300
