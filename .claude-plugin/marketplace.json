@@ -1,0 +1,19 @@
+{
+  "name": "paytomexliverp",
+  "owner": {
+    "name": "Luis-Dokkaebi"
+  },
+  "metadata": {
+    "description": "PaytomexLiverP agents, skills, commands and hooks"
+  },
+  "plugins": [
+    {
+      "name": "paytomexliverp",
+      "source": "./",
+      "description": "Agents, skills, commands, hooks and rules imported from ECC, plus caveman skills",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "workflow"
+    }
+  ]
+}
